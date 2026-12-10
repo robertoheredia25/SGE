@@ -1,0 +1,13 @@
+# Credenciales y entorno local
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Logs y temporales
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
